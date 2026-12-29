@@ -98,3 +98,48 @@
 - Post titles and bodies cannot be empty.
 - Comment bodies cannot be empty.
 - Required text fields containing only whitespace are rejected.
+
+## Database diagram
+
+```mermaid
+erDiagram
+    users {
+        int id PK
+        string username UK
+        string password_hash
+        string role
+        datetime created_at
+    }
+
+    topics {
+        int id PK
+        string name
+        string description
+        datetime created_at
+        datetime updated_at
+    }
+
+    posts {
+        int id PK
+        int topic_id FK
+        int author_id FK
+        string title
+        string body
+        datetime created_at
+        datetime updated_at
+    }
+
+    comments {
+        int id PK
+        int post_id FK
+        int author_id FK
+        string body
+        datetime created_at
+        datetime updated_at
+    }
+
+    users ||..o{ posts : writes
+    users ||..o{ comments : writes
+    topics ||..o{ posts : contains
+    posts ||..o{ comments : contains
+```
