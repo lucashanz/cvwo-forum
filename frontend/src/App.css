@@ -50,3 +50,44 @@
     min-height: 180px;
   }
 }
+
+.topic-title-button {
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.topic-title-button:hover {
+  text-decoration: underline;
+}
+
+.post-list {
+  display: grid;
+  gap: 16px;
+}
+
+.post-card {
+  padding: 20px;
+  border: 2px solid #222;
+  border-radius: 16px;
+}
+
+.post-meta {
+  margin: 0 0 8px;
+  color: #555;
+  font-size: 14px;
+}
+
+.post-card h4 {
+  margin: 0 0 8px;
+  font-size: 20px;
+}
+
+.post-card p:last-child {
+  margin: 0;
+  line-height: 1.5;
+}
