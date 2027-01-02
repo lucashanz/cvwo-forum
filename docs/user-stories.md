@@ -35,6 +35,6 @@
 
 - As an administrator, I can edit a topic’s name and description to clarify its purpose.
 
-- As an administrator, I can delete an unused topic to keep the forum organised.
+- As an administrator, I can delete a topic and its associated posts and comments to remove categories that are no longer needed.
 
 

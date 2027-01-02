@@ -51,5 +51,4 @@
 - Show an explanatory message when a topic has no posts.
 - Show an explanatory message when a post has no comments.
 - Display errors when an action fails.
-- Confirm deletion and explain when associated content
-  will also be deleted.
+- Confirm deletion and explain when associated content will also be deleted.
